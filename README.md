@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Manjot 👋
 
-<!--
-**mjt-2/mjt-2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering grad from McMaster University, looking for software engineering and data engineering roles.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+**Languages:** Python, JavaScript, TypeScript, C/C++, SQL, Java  
+**Frameworks:** Flask, React, Node.js, Pandas, Scikit-learn, XGBoost  
+**Tools:** PostgreSQL, Git, Docker, AWS, Linux, REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [NBA Comeback Predictor](https://github.com/mjt-2/nba-comeback-predictor) | ML model predicting NBA game comebacks in real time | Python, XGBoost, Flask, React, PostgreSQL |
+| Wi-Map | Indoor WiFi mapping with AR heatmap overlay | ESP32, C/C++, Python, Unity, ARCore |
+| Software-Defined Radio | Real-time FM radio receiver with full signal processing pipeline | C/C++, Python, Raspberry Pi |
+| 3D LiDAR Sensor | 360° scanning device generating 2D/3D point cloud plots | C++, Python, TI MSP432 |
+| Image Decompressor | FPGA-based YUV image decompression with VGA output | Verilog, Altera DE2 |
+| Pacemaker Device | Pacemaker with real-time telemetry and GUI monitor | Python, Simulink, Tkinter |
+
+## 📫 Connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/manjotsodhi/)
+- 🌐 [Portfolio](https://www.manjotsodhi.com/)
